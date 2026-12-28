@@ -3,6 +3,7 @@
 
 Router excuse: timed the drop, last percent with charger.
 Final revision: re-read the brief; verified twice under the limit.
+Parent test 2026-12-28: ran twice, entry.txt 104 chars, deterministic.
 """
 import os
 from pathlib import Path
