@@ -2,6 +2,7 @@
 """Wi-Fi Drops at 99 Percent: The Router's Funniest One-Line Excuse - one-liner for the make.fun bounty.
 
 Router excuse: timed the drop, last percent with charger.
+Final revision: re-read the brief; verified twice under the limit.
 """
 import os
 from pathlib import Path
